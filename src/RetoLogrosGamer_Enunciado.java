@@ -49,16 +49,16 @@ public class RetoLogrosGamer_Enunciado {
         String juego4 = "Pokemon";
 
 
-            int kills = 7;
-            int muertes = 0;
-            int asistencias = 4;
-            int tiempomin = 3;
-            int objetivos = 2;
-            boolean desconexion = true;
-            boolean hahabidoRQ = (desconexion == true);
-            int dañohecho = 5000;
-            int dañorecibido = 800;
-            int oro = 800;
+            int kills = 19;
+            int muertes = 4;
+            int asistencias = 2;
+            int tiempomin = 40;
+            int objetivos = 4;
+            boolean desconexion = false;
+            boolean hahabidoRQ = (desconexion == true && tiempomin < 5);
+            int dañohecho = 2000;
+            int dañorecibido = 230;
+            int oro = 600;
 
         // ------------------------------------------------------------
 
